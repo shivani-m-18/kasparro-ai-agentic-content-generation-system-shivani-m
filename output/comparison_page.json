@@ -1,0 +1,35 @@
+{
+  "title": "Product Comparison",
+  "products": {
+    "product_a": {
+      "name": "GlowBoost Vitamin C Serum",
+      "ingredients": "Vitamin C, Hyaluronic Acid",
+      "benefits": "Brightening, Fades dark spots",
+      "price": "₹699"
+    },
+    "product_b": {
+      "name": "RadiantGlow Vitamin C Serum",
+      "ingredients": "Vitamin C, Niacinamide",
+      "benefits": "Brightening, Reduces fine lines",
+      "price": "₹899"
+    }
+  },
+  "comparison": {
+    "name": {
+      "product_a": "GlowBoost Vitamin C Serum",
+      "product_b": "RadiantGlow Vitamin C Serum"
+    },
+    "ingredients": {
+      "product_a": "Vitamin C, Hyaluronic Acid",
+      "product_b": "Vitamin C, Niacinamide"
+    },
+    "benefits": {
+      "product_a": "Brightening, Fades dark spots",
+      "product_b": "Brightening, Reduces fine lines"
+    },
+    "price": {
+      "product_a": "₹699",
+      "product_b": "₹899"
+    }
+  }
+}

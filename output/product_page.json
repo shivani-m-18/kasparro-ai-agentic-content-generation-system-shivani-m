@@ -1,0 +1,22 @@
+{
+  "title": "GlowBoost Vitamin C Serum",
+  "overview": {
+    "name": "GlowBoost Vitamin C Serum",
+    "concentration": "10% Vitamin C",
+    "ingredients": "Vitamin C, Hyaluronic Acid",
+    "skin_type": "Oily, Combination"
+  },
+  "benefits": [
+    "Brightening",
+    "Fades dark spots"
+  ],
+  "usage_instructions": {
+    "instructions": "Apply 2–3 drops in the morning before sunscreen"
+  },
+  "safety_information": {
+    "side_effects": "Mild tingling for sensitive skin"
+  },
+  "pricing": {
+    "price": "₹699"
+  }
+}
